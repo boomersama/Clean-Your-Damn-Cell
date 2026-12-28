@@ -8,6 +8,10 @@ namespace CleanYourDamnCell
     {
         protected override Job TryGiveJob(Pawn pawn)
         {
+            if (!CanClean(pawn))
+            {
+                return null;
+            }
             Room room = pawn.GetRoom();
             if (room == null || !room.IsPrisonCell)
             {
@@ -35,6 +39,13 @@ namespace CleanYourDamnCell
             }
             job.targetQueueA.SortBy((LocalTargetInfo targ) => targ.Cell.DistanceToSquared(pawn.Position));
             return job;
+        }
+
+        // Same limits the base game puts on colonists: working hands, and not incapable of cleaning.
+        private static bool CanClean(Pawn pawn)
+        {
+            return pawn.health.capacities.CapableOf(PawnCapacityDefOf.Manipulation)
+                && !pawn.WorkTypeIsDisabled(WorkTypeDefOf.Cleaning);
         }
 
         private bool HasJobOnThing(Pawn pawn, Thing t)

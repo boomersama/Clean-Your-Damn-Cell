@@ -2,9 +2,9 @@
 using Verse;
 using Verse.AI;
 
-namespace CleanYourDamnCell
+namespace boomer_CleanYourDamnCell
 {
-    public class JobGiver_CleanCell : ThinkNode_JobGiver
+    public class boomer_JobGiver_CleanCell : ThinkNode_JobGiver
     {
         protected override Job TryGiveJob(Pawn pawn)
         {

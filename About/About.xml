@@ -1,6 +1,6 @@
 <ModMetaData>
 	<packageId>boomer.CleanYourDamnCell</packageId>
-	<name>Clean Your Damn Cell</name>
+	<name>[BW] Prisoners Are Not Swines Remix</name>
 	<author>boomer</author>
 	<description />
 	<supportedVersions>
@@ -9,11 +9,13 @@
 		<li>1.5</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<modVersion>1.7.0</modVersion>
+	<modVersion>1.7.1.0.0</modVersion>
 	<modIconPath IgnoreIfNoMatchingField="True" />
-	<url>https://github.com/boomers-lab/Clean-Your-Damn-Cell</url>
+	<url>https://github.com/boomersama/BW-Prisoners-Are-Not-Swines-Remix</url>
 	<modDependencies />
 	<loadBefore />
 	<loadAfter />
-	<incompatibleWith />
+	<incompatibleWith>
+		<li>bustedbunny.PrisonersAreNotSwines</li>
+	</incompatibleWith>
 </ModMetaData>
